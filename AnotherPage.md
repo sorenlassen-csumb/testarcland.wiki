@@ -1,0 +1,1 @@
+just a [[link|Home]] to the home page
